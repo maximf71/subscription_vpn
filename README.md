@@ -2,9 +2,11 @@
 
 Подписка для Happ / v2rayN / Streisand / v2rayNG / Hiddify.
 
-Сейчас в подписке **Hysteria2**:
-- 🇩🇪 Германия — UDP 443 + hop UDP 20000
-- 🇯🇵 Япония (Tokyo, 3x-ui) — UDP 443
+Сейчас в подписке **Hysteria 2 v2.14.0** — сервер `185.234.22.156` (Нью-Йорк):
+- 🇺🇸 США (NY) — UDP 443
+- 🇺🇸 США (NY, hop) — UDP 40000-49999 (port hopping)
+
+Обфускация `salamander`, TLS self-signed (`insecure=1`, SNI `www.bing.com`).
 
 ## Ссылка для клиента
 
@@ -14,8 +16,8 @@ https://raw.githubusercontent.com/maximf71/subscription_vpn/main/sub.txt#Мой-
 
 В Happ: **+ → Add subscription** → вставить ссылку выше → Update.
 
-## Панель 3x-ui (Япония)
+## Устаревшие файлы
 
-```
-https://23.131.136.70:2096/ggNq2KkYz1rSfcNjaC/
-```
+Ноды Германии и Японии из подписки удалены. `install-hysteria2-jp.sh` и
+`.github/workflows/setup-hysteria2.yml` относятся к старой ноде в Японии
+и больше не используются.
